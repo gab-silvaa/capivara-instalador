@@ -31,7 +31,6 @@ Requisitos: Windows 10 ou 11 (64 bits). Para converter Word → PDF, o Microsoft
 
 | Ferramenta | O que faz |
 |---|---|
-| **Em lote** | Vários arquivos, várias etapas numa passada só: OCR, marca d'água, numeração, compressão, PDF/A e assinatura, sempre na ordem certa (a assinatura por último). |
 | **OCR e compressão** | Deixa o PDF pesquisável (Ctrl+F), reduz o tamanho e gera PDF/A. Aceita PDFs e imagens; arraste arquivos ou pastas. Detecta sozinho os PDFs que já têm texto. |
 | **Editar PDF** | Editar texto existente (com a fonte, o negrito e a cor do original), escrever, marca-texto, retângulo, desenho à mão, imagem ou assinatura escaneada. *Apagar* e *Tarja preta* removem o conteúdo de verdade do arquivo. Ao salvar, pergunta se o arquivo também deve passar por OCR, compressão ou PDF/A. |
 | **Organizar e unificar PDF** | Juntar (unificar) PDFs e imagens, mudar a ordem das páginas arrastando, girar, excluir e dividir. Ao salvar, pergunta se o arquivo também deve passar por OCR, compressão ou PDF/A. |
@@ -45,7 +44,7 @@ Requisitos: Windows 10 ou 11 (64 bits). Para converter Word → PDF, o Microsoft
 
 | Ferramenta | O que faz |
 |---|---|
-| **Verificar assinatura** | Quem assinou, se é ICP-Brasil (qualificada) ou gov.br, se o documento foi alterado depois da assinatura, revogação do certificado, hash do arquivo; relatório em PDF. |
+| **Verificar assinatura** | Um ou vários PDFs (ou uma pasta), com a situação de cada um numa lista. Quem assinou, se é ICP-Brasil (qualificada) ou gov.br, se o documento foi alterado depois da assinatura, revogação do certificado, hash do arquivo; relatório em PDF (um para cada arquivo, se forem vários). |
 | **Comparar** | Mostra lado a lado o que mudou entre dois documentos (PDF, inclusive escaneado, Word, RTF ou texto), palavra por palavra. |
 | **Procurar em PDFs** | Busca uma palavra, nome, CPF ou matrícula dentro de todos os PDFs de uma pasta. |
 | **Ler em voz alta** | Lê PDF (inclusive escaneado), Word ou texto, destacando a frase lida: bom para conferir matrícula × título de ouvido. Vozes do Windows (sem internet) ou vozes neurais online. |
