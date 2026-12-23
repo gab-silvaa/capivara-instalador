@@ -32,12 +32,13 @@ Requisitos: Windows 10 ou 11 (64 bits). Para converter Word → PDF, o Microsoft
 | Ferramenta | O que faz |
 |---|---|
 | **OCR e compressão** | Deixa o PDF pesquisável (Ctrl+F), reduz o tamanho e gera PDF/A. Aceita PDFs e imagens; arraste arquivos ou pastas. Detecta sozinho os PDFs que já têm texto. |
-| **Editar PDF** | Editar texto existente (com a fonte, o negrito e a cor do original), escrever, marca-texto, retângulo, desenho à mão, imagem ou assinatura escaneada. *Apagar* e *Tarja preta* removem o conteúdo de verdade do arquivo. Ao salvar, pergunta se o arquivo também deve passar por OCR, compressão ou PDF/A. |
-| **Organizar e unificar PDF** | Juntar (unificar) PDFs e imagens, mudar a ordem das páginas arrastando, girar, excluir e dividir. Ao salvar, pergunta se o arquivo também deve passar por OCR, compressão ou PDF/A. |
+| **Editar PDF** | Editar texto existente (com a fonte, o negrito e a cor do original), escrever, marca-texto, retângulo, desenho à mão, imagem ou assinatura escaneada. *Apagar* e *Tarja preta* removem o conteúdo de verdade do arquivo. Ao salvar, pergunta se o arquivo também deve passar por OCR, compressão ou PDF/A, e se já deve ser assinado. |
+| **Organizar e unificar PDF** | Juntar (unificar) PDFs e imagens, mudar a ordem das páginas arrastando, girar, excluir e dividir. Ao salvar, pergunta se o arquivo também deve passar por OCR, compressão ou PDF/A, e se já deve ser assinado. |
 | **Converter e PDF/A** | PDF/A sem OCR; Word ou imagem → PDF; PDF → Word (o escaneado vira Word com o texto reconhecido); PDF → imagem (PNG, JPG, TIFF). |
 | **Marca d'água e numeração** | Marca de texto em diagonal ou de imagem (logo, brasão, selo), clara, média, forte ou sem transparência; carimbo num quadro ("CONFERE COM O ORIGINAL"); numeração "Página 1 de 12", "Fls. 1"… Prévia em que dá para arrastar a marca e o carimbo. |
 | **Senha** | Proteger com senha (AES-256), para abrir ou só para imprimir/copiar/editar; remover a senha de quem a sabe. |
-| **Assinar PDF** | Assinatura digital de um ou vários PDFs de uma vez, com certificado **A1** (arquivo .pfx) ou **A3** (token/cartão, pelo Windows), no padrão PAdES. No token, o PIN é pedido no primeiro arquivo, e um PIN recusado para o lote sem nova tentativa. |
+| **Assinar PDF** | Assinatura digital de um ou vários PDFs de uma vez, com certificado **A1** (arquivo .pfx) ou **A3** (token/cartão, pelo Windows), no padrão PAdES. No token, o PIN é pedido no primeiro arquivo, e um PIN recusado para o lote sem nova tentativa. Carimbo visível opcional, *"Assinado digitalmente por…"*: onde você colocar ou no espaço em branco da última página, com tamanho e opacidade ajustáveis. |
+| **Pré-configuração** | Para cada aba, o que fazer sozinho com o PDF salvo (OCR, compressão, PDF/A e assinatura): ele já sai pronto, e só a senha do token ou do certificado é pedida. |
 | **Reparar PDF** | Recupera PDFs danificados que não abrem ou abrem com erro: reconstrói a estrutura, reescreve o arquivo e, em último caso, salva as páginas que ainda se leem. |
 
 ### Conferência
